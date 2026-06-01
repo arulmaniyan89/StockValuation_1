@@ -1,0 +1,13 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "stock-evaluator-frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "C:\\Users\\arulm\\StockValuation_1\\frontend",
+      "port": 3000,
+      "autoPort": true
+    }
+  ]
+}

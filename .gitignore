@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+venv/
+.env
+.venv
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Editor
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Data/cache
+*.db
+*.sqlite
+*.sqlite3
+bhavcopy_cache/
+
+# Streamlit
+.streamlit/
